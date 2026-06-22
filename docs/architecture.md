@@ -1,0 +1,1 @@
+Documents -> OCR -> Entity Extraction -> Knowledge Graph -> FAISS -> RAG -> FastAPI -> React
